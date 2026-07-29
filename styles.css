@@ -1,0 +1,166 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fff7f2;
+    color: #333;
+}
+
+/* ENCABEZADO */
+header {
+    background-color: #ffb6b9;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    color: white;
+    font-size: 2.5rem;
+}
+
+/* CONTENEDOR PRINCIPAL */
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+/* BUSCADOR */
+.search {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+#input {
+    width: 300px;
+    padding: 12px;
+    border: 2px solid #ffb6b9;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+#input:focus {
+    border-color: #ff8fa3;
+}
+
+#buscar {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ff8fa3;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#buscar:hover {
+    background-color: #ff6f91;
+}
+
+/* CONTENEDOR DE TARJETAS (GRID) */
+#contenedor-recetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+/* TARJETA DE RECETA */
+.tarjeta {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-self: start; /* Permite que las tarjetas no expandidas mantengan su tamaño individual */
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.tarjeta h2 {
+    margin: 15px;
+    font-size: 22px;
+}
+
+.tarjeta p {
+    margin: 0 15px 10px;
+}
+
+/* BOTÓN "VER RECETA" */
+.ver-receta {
+    display: inline-block;
+    margin: 15px;
+    padding: 10px 15px;
+    background-color: #ff8fa3;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+    align-self: flex-start;
+}
+
+.ver-receta:hover {
+    background-color: #ff6f91;
+}
+
+/* CLASE AUXILIAR PARA OCULTAR ELEMENTOS */
+.hidden {
+    display: none;
+}
+
+/* SECCIÓN DETALLE DE LA RECETA (EXPANDIBLE) */
+.detalle-expandido {
+    padding: 15px;
+    border-top: 1px solid #ffe1e1;
+    background-color: #fffaf8;
+}
+
+.detalle-expandido h3 {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    color: #ff6f91;
+    font-size: 1.1rem;
+}
+
+.detalle-expandido ul {
+    list-style-type: disc;
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+.detalle-expandido li {
+    margin: 4px 0;
+    font-size: 0.95rem;
+}
+
+.detalle-expandido .lista-pasos {
+    list-style-type: decimal;
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+.detalle-expandido .lista-pasos li {
+    margin: 8px 0;
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
